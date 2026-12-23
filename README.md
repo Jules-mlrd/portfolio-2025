@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.jpg" alt="Creative Developer, a 2025 prototype of my portfolio built with React Three Fiber" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp"><img src=".github/assets/banner-light.webp" alt="Creative Developer, a 2025 prototype of my portfolio built with React Three Fiber" width="100%"></picture>
 </p>
 
 A **2025 prototype of my portfolio**, kept here as a record of the exploration. The finished portfolio is
@@ -8,7 +8,7 @@ A **2025 prototype of my portfolio**, kept here as a record of the exploration. 
 It is a single-page site where a 3D scene sits behind the content: glass and iridescent metal objects move between
 keyframes as you scroll, and the selected works open as a draggable 3D gallery.
 
-![Portfolio sections: hero, about, method and skills, selected works](.github/assets/screens.jpg)
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screens-dark.webp"><img src=".github/assets/screens-light.webp" alt="Portfolio sections: hero, about, method and skills, selected works"></picture>
 
 ## What is inside
 
